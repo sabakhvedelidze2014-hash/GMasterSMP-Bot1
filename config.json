@@ -1,0 +1,7 @@
+{
+  "token": "MTUwMTg4NjE1OTU3ODQ2ODQxMw.GaFYgH.-n-_mq5b7LhVUtd5nQOYnRYInsv9E5fONQ7S38",
+  "mcBridgePort": 25575,
+  "mcChatPort": 25576,
+  "httpPort": 3000,
+  "webhookSecret": "gmastersmpsecret"
+}
